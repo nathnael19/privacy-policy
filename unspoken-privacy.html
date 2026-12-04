@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy policy for Unspoken, an anonymous confession app." />
+  <title>Unspoken Privacy Policy</title>
+  <style>
+    body {
+      margin: 0;
+      background: #ffffff;
+      color: #1f2937;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 34px;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0 0 32px;
+      color: #6b7280;
+      font-size: 14px;
+    }
+
+    h2 {
+      margin: 36px 0 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e5e7eb;
+      font-size: 21px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      margin: 22px 0 6px;
+      font-size: 16px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul,
+    ol {
+      margin: 8px 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 6px 0;
+    }
+
+    a {
+      color: #5b3df5;
+    }
+
+    code {
+      padding: 2px 5px;
+      border-radius: 5px;
+      background: #f3f4f6;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92em;
+    }
+
+    .notice {
+      margin: 24px 0;
+      padding: 14px 16px;
+      border-left: 4px solid #5b3df5;
+      background: #f5f3ff;
+      color: #312e81;
+    }
+
+    footer {
+      margin-top: 44px;
+      color: #6b7280;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Unspoken Privacy Policy</h1>
+    <p class="meta">Effective date: December 4, 2026 &nbsp;·&nbsp; Last updated: December 4, 2026</p>
+
+    <p>
+      Unspoken is an anonymous confession app that lets people publish short confessions, read public confessions, react to them, and comment on them. This policy explains what information the app collects, how it is used, and the choices available to you.
+    </p>
+
+    <div class="notice">
+      <strong>Important:</strong> Unspoken is anonymous by design, not guaranteed anonymous. Do not post names, contact details, precise location, credentials, photos, or other information that could identify you or someone else.
+    </div>
+
+    <h2>Information we collect</h2>
+
+    <h3>Content you submit</h3>
+    <ul>
+      <li><strong>Confessions:</strong> the text you write, selected feeling/category, timestamp, generated user tag, likes, comments count, energy, and reactions.</li>
+      <li><strong>Comments and replies:</strong> the text you write, timestamp, generated user tag, likes, and parent comment reference.</li>
+      <li><strong>Interactions:</strong> reactions/likes you choose, stored with the confession to calculate totals.</li>
+    </ul>
+    <p>
+      Confessions, comments, reactions, and related metadata are stored in Google Cloud Firestore and are visible to users of the app according to the app's features.
+    </p>
+
+    <h3>Authentication and anonymous identifiers</h3>
+    <ul>
+      <li>The app uses Firebase Authentication anonymous sign-in, which creates an anonymous Firebase user ID (UID).</li>
+      <li>Your UID is used to associate your confessions, comments, reactions, vault items, and notification subscription.</li>
+      <li>The UID is not shown as a public username in the app UI, but it may be stored in app data and databases alongside your content or interactions.</li>
+      <li>The app stores the UID locally in secure device storage as a vault recovery key.</li>
+    </ul>
+    <p>
+      Anonymous authentication means the app does not ask for your name, email, phone number, or password. It does not mean your activity is untraceable or that content cannot identify you.
+    </p>
+
+    <h3>Push notification data</h3>
+    <ul>
+      <li>If you allow notifications, Firebase Cloud Messaging and OneSignal process device push tokens and subscription data needed to deliver notifications.</li>
+      <li>The app links your anonymous Firebase UID to OneSignal as an external ID so notifications can be sent to subscribed users.</li>
+      <li>When a confession is published, the app may send a push notification to subscribed users. That notification may include a confession preview or excerpt.</li>
+      <li>Notification providers may process technical data such as IP address, device/OS information, app version, and notification status.</li>
+    </ul>
+
+    <h3>Technical and usage data</h3>
+    <ul>
+      <li>Service providers may process IP address, device identifiers, operating system version, app version, timestamps, and network information needed to provide Firebase, OneSignal, hosting, authentication, database, messaging, and font services.</li>
+      <li>The app uses Google Fonts through the <code>google_fonts</code> package. When fonts are downloaded, Google may receive standard request information such as IP address.</li>
+      <li>The app code does not currently use Firebase Analytics or advertising SDKs, and the app does not show third-party ads.</li>
+    </ul>
+
+    <h3>Permissions</h3>
+    <ul>
+      <li><strong>Internet:</strong> required to connect to Firebase, OneSignal, deep links, fonts, and app content.</li>
+      <li><strong>Notifications:</strong> requested so the app can send alerts about new confessions.</li>
+    </ul>
+    <p>
+      The app does not currently request access to your contacts, precise location, photos, camera, microphone, files, calendar, or health data.
+    </p>
+
+    <h3>Local storage and backups</h3>
+    <ul>
+      <li>The app stores the anonymous UID locally using secure storage for vault recovery.</li>
+      <li>Android may back up app data according to your device backup settings. The app's backup rules can include app preferences, local databases, and Flutter app storage.</li>
+      <li>Uninstalling the app removes local app data from the device, but does not necessarily delete confessions, comments, reactions, or anonymous account data already stored in Firebase.</li>
+    </ul>
+
+    <h2>How we use information</h2>
+    <ul>
+      <li>To create, display, update, and moderate the confession feed, vault, comments, reactions, and likes.</li>
+      <li>To provide anonymous authentication and keep your vault items associated with your anonymous UID.</li>
+      <li>To send push notifications about new confessions if you grant notification permission.</li>
+      <li>To open shared confession links and deep links into the app.</li>
+      <li>To prevent abuse, enforce app rules, investigate reports, and comply with legal obligations.</li>
+      <li>To operate, secure, troubleshoot, and improve the app.</li>
+    </ul>
+    <p>We do not sell your personal information and do not use confession content to show you third-party ads.</p>
+
+    <h2>Public content and sharing</h2>
+    <ul>
+      <li>Confessions and comments are public within the app and may be read by other users.</li>
+      <li>Sharing a confession uses your device's share sheet. The app you choose receives the confession text and link; that app's privacy policy applies.</li>
+      <li>Deep links such as <code>https://confession-78962.web.app/confession/&lt;id&gt;</code> can open a specific confession in the app or web page.</li>
+      <li>Even if a confession appears anonymous, the text itself may contain identifying details or may be recognizable to people who know you.</li>
+    </ul>
+
+    <h2>Third-party services</h2>
+    <ul>
+      <li><strong>Google Firebase</strong> — <a href="https://firebase.google.com/support/privacy">privacy</a>: anonymous authentication, Firestore database, Cloud Messaging, and hosting support.</li>
+      <li><strong>OneSignal</strong> — <a href="https://onesignal.com/privacy_policy">privacy</a>: push notification delivery and subscription management.</li>
+      <li><strong>Google Fonts / Google services</strong> — <a href="https://policies.google.com/privacy">privacy</a>: font delivery and related Google service processing.</li>
+    </ul>
+    <p>Third-party services have their own privacy policies. We encourage you to review them.</p>
+
+    <h2>Data retention and deletion</h2>
+    <ul>
+      <li>Confessions, comments, reactions, and related records are stored in Firebase until they are removed.</li>
+      <li>The current app does not provide an in-app delete control for confessions or comments.</li>
+      <li>You can request deletion of content associated with your anonymous UID by contacting us with the confession link, comment text, user tag, or other details that help us locate the item.</li>
+      <li>Deleting the app from your device removes local app data but does not automatically delete server-side content.</li>
+      <li>We may retain limited records as required for security, abuse prevention, legal compliance, or dispute resolution.</li>
+    </ul>
+
+    <h2>Your choices and rights</h2>
+    <ul>
+      <li>You can disable notifications in your device settings or within the app's permission prompt.</li>
+      <li>You can uninstall the app or clear its local data from Android settings.</li>
+      <li>You can choose not to publish confessions or comments.</li>
+      <li>Depending on your location, you may have rights to access, correct, delete, restrict, or object to processing of your personal data, and to lodge a complaint with a data protection authority.</li>
+      <li>Because the app uses anonymous authentication, we may need information such as the confession link, comment text, user tag, or approximate creation time to locate your data.</li>
+    </ul>
+
+    <h2>Children's privacy</h2>
+    <p>
+      Unspoken is not directed to children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child has provided personal information, contact us and we will take appropriate steps.
+    </p>
+
+    <h2>Security</h2>
+    <p>
+      We use Firebase, OneSignal, and standard app security practices to protect information in transit and at rest. However, no method of transmission or storage is completely secure, and public user-generated content should be treated carefully.
+    </p>
+
+    <h2>International transfers</h2>
+    <p>
+      Our service providers may process information in the United States and other countries where they operate. By using the app, you understand that your information may be transferred to and processed in those locations.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. If we make material changes, we will update the effective date and, where appropriate, provide notice in the app or on this page. Continued use of the app after changes means you accept the updated policy.
+    </p>
+
+    <h2>Contact us</h2>
+    <ul>
+      <li>Email: <a href="mailto:nathnaelnigussie19@gmail.com">nathnaelnigussie19@gmail.com</a></li>
+      <li>Website: <a href="https://confession-78962.web.app/">https://confession-78962.web.app/</a></li>
+      <li>App: Unspoken for Android</li>
+    </ul>
+    <p>For privacy questions, deletion requests, or reports of abusive content, contact us using the email above.</p>
+
+    <footer>© 2026 Unspoken. All rights reserved.</footer>
+  </main>
+</body>
+</html>
